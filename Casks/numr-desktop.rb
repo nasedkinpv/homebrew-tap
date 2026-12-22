@@ -1,9 +1,9 @@
 cask "numr-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.11.0"
-  sha256 arm:   "4732d21d45062a582c8b47346ea13d2bc95b2b875bb9d8f8551a2b50896a995c",
-         intel: "61169ef40cb12ba54ee20a225767fb9627f56892929a46841e01bcc4f131fdaf"
+  version "0.11.1"
+  sha256 arm:   "3fba9eb824b9e75a4afaa6b1ac40e5ecc8c539b4864e01a4aebdd22cb43321ab",
+         intel: "ef438aa30dd1e4194d20015a886af9261115528f84d91074836ddb90c1fe4b09"
 
   url "https://github.com/nasedkinpv/numr-desktop/releases/download/v#{version}/numr_#{version}_#{arch}.dmg"
   name "numr"

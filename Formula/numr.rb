@@ -1,17 +1,17 @@
 class Numr < Formula
   desc "Text calculator for natural language expressions with a vim-style TUI"
   homepage "https://github.com/nasedkinpv/numr"
-  version "0.9.4"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nasedkinpv/numr/releases/download/v#{version}/numr-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "bcf5a39ca98db25bd979c0c2b9c9092a1427ec82549975b0fd7cffa726c0a6c6"
+      sha256 "cba10b1a02dd03b7d1d238f8189f7b5a8b538f7ecef0ab14f7eeeaf5747e7d40"
     end
     on_intel do
       url "https://github.com/nasedkinpv/numr/releases/download/v#{version}/numr-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "23a6ea17b6ca2be19aba41bd62e24c2de2a42d17e9baff888a991f6394f8f83f"
+      sha256 "be23c9f8f1156c11e646605bb428da28b32e9d48562b6ba17d3776567fea4f31"
     end
   end
 
